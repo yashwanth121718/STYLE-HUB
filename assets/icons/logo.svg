@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="500" height="120">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#F5DE88"/>
+      <stop offset="100%" stop-color="#C49B24"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1A2E"/>
+      <stop offset="100%" stop-color="#2D1B36"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Logo Mark Crest -->
+  <rect x="10" y="15" width="90" height="90" rx="20" fill="url(#bgGrad)" stroke="#D4AF37" stroke-width="3"/>
+  
+  <!-- Crown Icon -->
+  <path d="M30 75 L38 45 L55 60 L72 45 L80 75 Z" fill="url(#goldGrad)" />
+  <circle cx="38" cy="40" r="4" fill="#D4AF37"/>
+  <circle cx="55" cy="52" r="4" fill="#D4AF37"/>
+  <circle cx="72" cy="40" r="4" fill="#D4AF37"/>
+  <rect x="30" y="78" width="50" height="6" rx="3" fill="url(#goldGrad)" />
+
+  <!-- Typography -->
+  <text x="120" y="72" font-family="'Playfair Display', Georgia, serif" font-size="52" font-weight="700" fill="#1A1A2E" letter-spacing="4">STYLE<tspan fill="#E91E63">HUB</tspan></text>
+  <text x="122" y="98" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#D4AF37" letter-spacing="5">HAUTE COUTURE &amp; CASUALS</text>
+</svg>
